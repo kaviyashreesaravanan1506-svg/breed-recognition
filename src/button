@@ -1,0 +1,15 @@
+<div style={styles.navLinks}>
+
+  <button style={styles.navButton}>
+    🏠 Home
+  </button>
+
+  <button style={styles.activeButton}>
+    🔍 Breed Detector
+  </button>
+
+  <button style={styles.navButton}>
+    📖 Encyclopedia
+  </button>
+
+</div>
